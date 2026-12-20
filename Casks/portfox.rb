@@ -1,6 +1,6 @@
 cask "portfox" do
-  version "2.0.0"
-  sha256 "e7a1c5b244eb9fba83930f84d8eac30f99667e92bed9f030527fcc5ad795e645"
+  version "2.1.0"
+  sha256 "b909d280d167458ec7b8c847ff90ea895eeeaf207d8dc6ef76989e9c35203bf5"
 
   url "https://github.com/xergic/portfox/releases/download/v#{version}/Portfox-#{version}.dmg"
   name "Portfox"
