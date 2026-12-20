@@ -1,6 +1,6 @@
 cask "localfox" do
-  version "2.0.0"
-  sha256 "b9db72dae4272ff18388891fd2c593e2ec19ac1893ebdbdb7e4257c3e1359cd3"
+  version "2.1.0"
+  sha256 "038330768a8b4e1d32d2f80edfbd863ad969b3353dbb3a29d1c5090893d64260"
 
   url "https://github.com/xergic/localfox/releases/download/v#{version}/Localfox-#{version}.dmg"
   name "Localfox"
